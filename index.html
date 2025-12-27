@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Délice Menu | Fresh & Sweet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+
+            --primary-green: #5b7052;
+
+            --accent-gold: #c68a5c;
+
+            --bg-cream: #f4f1ea;
+
+            --white: #ffffff;
+
+            --shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+        }
+
+
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { font-family: 'Cairo', sans-serif; background-color: var(--bg-cream); color: #333; scroll-behavior: smooth; }
+
+
+
+        header {
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            background: var(--white);
+
+            border-bottom: 5px solid var(--primary-green);
+
+        }
+
+        .logo-text { font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--primary-green); margin-bottom: 0; }
+
+        .tagline { font-family: 'Playfair Display', serif; font-style: italic; color: var(--accent-gold); font-size: 1.2rem; margin-top: -10px; }
+
+        .phone { font-weight: bold; margin-top: 15px; color: var(--primary-green); font-size: 1.1rem; }
+
+
+
+        nav {
+
+            position: sticky; top: 0; background: var(--white); box-shadow: var(--shadow);
+
+            z-index: 1000; display: flex; justify-content: center; padding: 15px; gap: 15px; overflow-x: auto;
+
+        }
+
+        nav a {
+
+            text-decoration: none; color: var(--primary-green); font-weight: bold; padding: 8px 18px;
+
+            border-radius: 25px; border: 1px solid var(--primary-green); white-space: nowrap; transition: 0.3s;
+
+        }
+
+        nav a:hover { background: var(--primary-green); color: var(--white); }
+
+
+
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+
+
+        .section-header {
+
+            display: flex; justify-content: space-between; align-items: center;
+
+            background: var(--primary-green); color: white; padding: 10px 25px;
+
+            border-radius: 10px; margin: 50px 0 30px;
+
+        }
+
+        .section-header h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; }
+
+        .section-header .arabic { font-size: 1.8rem; }
+
+
+
+        .item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 25px; }
+
+
+
+        .item-card { background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+
+
+
+        .item-img {width: 100%;
+
+    aspect-ratio: 4 / 3;
+
+    background-size: cover;
+
+    background-position: center;}
+
+        .cocktail-img {
+
+    background-position: center 35%;
+
+}
+
+
+
+
+
+        .item-content { padding: 20px; }
+
+        .item-title-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+
+        .title-en { font-weight: bold; color: var(--primary-green); }
+
+        .title-ar { font-size: 1.3rem; font-weight: 700; }
+
+
+
+        .price-grid {
+
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px;
+
+            text-align: center; background: #f9f9f9; padding: 10px; border-radius: 8px; border: 1px solid #eee;
+
+        }
+
+        .price-col { font-size: 0.9rem; font-weight: bold; }
+
+        .size-label { display: block; font-size: 0.7rem; color: var(--accent-gold); text-transform: uppercase; margin-bottom: 3px; }
+
+
+
+        .single-price { font-size: 1.2rem; font-weight: bold; color: var(--primary-green); text-align: center; padding: 10px; }
+	.crepe-prices {
+    display: flex;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+.crepe-option {
+    display: flex;
+    gap: 6px;
+}
+
+
+
+
+        footer { text-align: center; padding: 60px 20px; color: #777; font-size: 0.9rem; }
+
+
+
+        @media (max-width: 600px) { .logo-text { font-size: 2.8rem; } .item-grid { grid-template-columns: 1fr; } }
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+<header>
+
+    <h1 class="logo-text">Délice</h1>
+
+    <p class="tagline">more than just juice</p>
+
+    <p class="phone">📞 76 039 092</p>
+
+</header>
+
+
+
+<nav>
+
+    <a href="#juices">Fresh Juices</a>
+
+    <a href="#cups">Cups</a>
+
+    <a href="#crepe">Crepes</a>
+
+    <a href="#ashta">Ashta Plates</a>
+
+</nav>
+
+
+
+<div class="container">
+
+
+
+    <section id="juices">
+
+        <div class="section-header">
+
+            <h2>Fresh Juices</h2>
+
+            <span class="arabic">عصائر</span>
+
+        </div>
+
+        
+
+        <div class="item-grid">
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/l7bmewI.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Fruit Pieces</span><span class="title-ar">شقف</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>300</div>
+
+                        <div class="price-col"><span class="size-label">M</span>400</div>
+
+                        <div class="price-col"><span class="size-label">L</span>500</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>---</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img cocktail-img" style="background-image: url(https://i.imgur.com/ENAUyPF.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Cocktail</span><span class="title-ar">كوكتيل</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>200</div>
+
+                        <div class="price-col"><span class="size-label">M</span>250</div>
+
+                        <div class="price-col"><span class="size-label">L</span>300</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>500</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/3TseMad.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Strawberry</span><span class="title-ar">فريز</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>200</div>
+
+                        <div class="price-col"><span class="size-label">L</span>250</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>450</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/BTKkmWw.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Avocado & Strawberry</span><span class="title-ar">أفوكا وفريز</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>200</div>
+
+                        <div class="price-col"><span class="size-label">M</span>250</div>
+
+                        <div class="price-col"><span class="size-label">L</span>300</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>500</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/wGZJwmP.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Avocado & Mango</span><span class="title-ar">افوكا ومانغا</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>200</div>
+
+                        <div class="price-col"><span class="size-label">M</span>250</div>
+
+                        <div class="price-col"><span class="size-label">L</span>300</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>500</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/6fEJY2r.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Watermelon</span><span class="title-ar">بطيخ</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>200</div>
+
+                        <div class="price-col"><span class="size-label">L</span>250</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>450</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/Maq9tbI.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Melon</span><span class="title-ar">شمام</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>200</div>
+
+                        <div class="price-col"><span class="size-label">L</span>250</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>450</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/A46aW00.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Mango</span><span class="title-ar">مانغا</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>200</div>
+
+                        <div class="price-col"><span class="size-label">M</span>300</div>
+
+                        <div class="price-col"><span class="size-label">L</span>350</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>500</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/KK12CZJ.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Avocado</span><span class="title-ar">أفوكا</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>200</div>
+
+                        <div class="price-col"><span class="size-label">M</span>300</div>
+
+                        <div class="price-col"><span class="size-label">L</span>350</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>500</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/dL8D0yE.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Lemon</span><span class="title-ar">ليمون</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>100</div>
+
+                        <div class="price-col"><span class="size-label">M</span>150</div>
+
+                        <div class="price-col"><span class="size-label">L</span>200</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/0ULOJwY.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Carrot</span><span class="title-ar">جزر</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>200</div>
+
+                        <div class="price-col"><span class="size-label">L</span>250</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/heO43tH.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Carrot & Lemon</span><span class="title-ar">جزر وليمون</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>200</div>
+
+                        <div class="price-col"><span class="size-label">L</span>250</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/VgEYRhr.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Banana, Milk & Honey</span><span class="title-ar">حليب موز وعسل</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>150</div>
+
+                        <div class="price-col"><span class="size-label">M</span>250</div>
+
+                        <div class="price-col"><span class="size-label">L</span>300</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/9mDIeOQ.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Mint Lemonade</span><span class="title-ar">ليموناضة نعنع</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>100</div>
+
+                        <div class="price-col"><span class="size-label">M</span>150</div>
+
+                        <div class="price-col"><span class="size-label">L</span>200</div>
+
+                        <div class="price-col"><span class="size-label">XL</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="cups">
+
+        <div class="section-header">
+
+            <h2>Special Cups</h2>
+
+            <span class="arabic">CUPS</span>
+
+        </div>
+
+        <div class="item-grid">
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/PZsZSJv.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Dubai Strawberry</span><span class="title-ar">دبي فريز</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>300</div>
+
+                        <div class="price-col"><span class="size-label">M</span>350</div>
+
+                        <div class="price-col"><span class="size-label">L</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/3ycQb7n.png);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Avoca + Lotus</span><span class="title-ar">أفوكا لوتس</span></div>
+
+                    <div class="price-grid">
+
+                        <div class="price-col"><span class="size-label">S</span>300</div>
+
+                        <div class="price-col"><span class="size-label">M</span>350</div>
+
+                        <div class="price-col"><span class="size-label">L</span>400</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="crepe">
+
+        <div class="section-header">
+
+            <h2>Crepes</h2>
+
+            <span class="arabic">كريب</span>
+
+        </div>
+     <div class="item-grid">
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/EewinIa.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Nutella</span><span class="title-ar">نوتيلا</span></div>
+
+                    <div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>400</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img cocktail-img" style="background-image: url(https://i.imgur.com/xcGhlWL.png);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Lotus</span><span class="title-ar">لوتيس</span></div>
+
+                    <div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>400</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/TZxqW5R.png);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Oreo</span><span class="title-ar">اوريو</span></div>
+
+                    <div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>400</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/CnZzcL9.jpeg);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Kinder bueno</span><span class="title-ar">كيندر</span></div>
+
+                    <div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>400</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/UOdVygg.png);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Kinder</span><span class="title-ar">كيندر</span></div>
+		<div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>400</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+                    
+
+                </div>
+
+            </div>
+
+
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/lPuTWcp.png);"></div>
+
+                <div class="item-content">
+
+                    <div class="item-title-row"><span class="title-en">Pistachio</span><span class="title-ar">فستق</span></div>
+		<div class="crepe-prices">
+    <div class="crepe-option">Crepe <span>500</span></div>
+    <div class="crepe-option">Pasta Crepe <span>500</span></div>
+</div>
+
+                    
+
+                </div>
+
+            </div>
+
+
+
+            
+     </section>
+
+
+
+    <section id="ashta">
+
+        <div class="section-header">
+
+            <h2>Ashta Plates</h2>
+
+            <span class="arabic">صحن قشطة</span>
+
+        </div>
+
+        <div class="item-grid">
+
+            <div class="item-card">
+
+                <div class="item-img" style="background-image: url(https://i.imgur.com/3XrXONv.jpeg);"></div>
+
+                <div class="single-price">Small: 500 | Medium: 700 | Large: 900</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+</div>
+
+
+
+<footer>
+
+    <p>&copy; 2025 Délice Restaurant. Experience the freshness.</p>
+
+</footer>
+
+
+
+</body>
+
+</html>
